@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "postdaily",
+  "displayName": "PostDaily",
+  "version": "1.0.0",
+  "description": "Draft, schedule and publish posts on Instagram, Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky and Mastodon. Drafts first; asks before it publishes.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my PostDaily channels",
+    "Draft a Bluesky and a Mastodon post about our new feature",
+    "How did my posts do last month?"
+  ],
+  "author": {
+    "name": "PostDaily",
+    "email": "support@postdaily.app",
+    "url": "https://www.postdaily.app"
+  },
+  "homepage": "https://www.postdaily.app/help/connect-ai-apps",
+  "repository": "https://github.com/GalaxyWayAI/postdaily-gemini-extension",
+  "license": "MIT",
+  "keywords": [
+    "postdaily",
+    "social-media",
+    "scheduling",
+    "publishing",
+    "instagram",
+    "tiktok",
+    "bluesky",
+    "mastodon",
+    "mcp"
+  ]
+}
