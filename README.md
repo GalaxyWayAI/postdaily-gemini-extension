@@ -18,15 +18,14 @@ use the same MCP server and the same `posting` skill.
 
 ### Antigravity CLI
 
-1. Download the plugin and install it:
+1. Install the plugin:
 
    ```bash
-   git clone https://github.com/GalaxyWayAI/postdaily-gemini-extension.git
-   agy plugin install ./postdaily-gemini-extension
+   agy plugin install https://github.com/GalaxyWayAI/postdaily-gemini-extension
    ```
 
-   Or, inside Antigravity, open `/plugin` and choose
-   **+ Install from local directory...**.
+   In the Antigravity app, use **Customizations → Plugins → + Install from
+   URL** with the same address.
 2. In Antigravity, open `/plugin`, expand **postdaily** under **Installed**
    and choose **Sign in...**.
 
