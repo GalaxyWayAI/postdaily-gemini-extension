@@ -75,7 +75,9 @@ level. After that the tools just work.
 
 ## Access levels
 
-A connection is Full access, Drafts only or Read only, and only sees the
-tools its level allows. If a tool you need is missing, tell the user to
-reconnect with a higher level: sign in again the same way and choose the
-level on PostDaily's consent page.
+A connection is Full access, Drafts only or Read only, and only sees the tools
+its level allows. If a tool or a workspace you need is missing, tell the user
+to open https://www.postdaily.app/settings/agents, select **Edit** next to
+this app and choose a higher level or tick the workspace. It applies on the
+next request. Don't tell them to disconnect or reconnect for this. If a tool
+is still missing afterwards, ask them to start a new session.
