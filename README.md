@@ -3,7 +3,7 @@
 Draft, schedule and publish social media posts from
 [Antigravity](https://antigravity.google) or [Gemini CLI](https://geminicli.com)
 with [PostDaily](https://www.postdaily.app):
-Instagram, Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky and
+Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky and
 Mastodon. Ask in plain words. Each post is checked against the network's
 rules before it is saved, drafts are the default, and publishing a post
 immediately always needs your clear yes first.

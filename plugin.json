@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "postdaily",
   "displayName": "PostDaily",
-  "version": "1.0.2",
-  "description": "Draft, schedule and publish posts on Instagram, Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky and Mastodon. Drafts first; asks before it publishes.",
+  "version": "1.0.3",
+  "description": "Draft, schedule and publish to Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky and Mastodon. Asks before it publishes.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "List my PostDaily channels",
